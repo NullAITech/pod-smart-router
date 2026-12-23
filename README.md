@@ -20,7 +20,7 @@
 ## 30-Second Quickstart
 
 ```bash
-git clone https://github.com/1nc0gn30/pod-smart-router.git
+git clone https://github.com/NullAITech/pod-smart-router.git
 cd pod-smart-router
 pip install -e .
 ./bin/pod-smart-router route --sku gildan_18000 --country GB --rule balanced
@@ -61,7 +61,7 @@ The HTTP server binds to `127.0.0.1` by default and accepts browser requests onl
 ## Install
 
 ```bash
-git clone https://github.com/1nc0gn30/pod-smart-router.git
+git clone https://github.com/NullAITech/pod-smart-router.git
 cd pod-smart-router
 pip install -e .
 ```
